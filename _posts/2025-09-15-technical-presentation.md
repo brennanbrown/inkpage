@@ -121,13 +121,7 @@ speeches.md       # Archive page
 - Single HTTP request per page
 - Total compatibility with old browsers
 - Sub-10KB page weight
-
-## Conclusion
-
-By embracing constraints and focusing on core functionality, we've created a reading platform that works reliably on the most limited devices while remaining easy to maintain and extend.
-
-The key insight: Less is often more, especially when dealing with constrained environments.
-
+  
 ---
 
 *End of document*

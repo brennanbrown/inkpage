@@ -101,22 +101,6 @@ The front was broken by a line of French windows, glowing now with reflected gol
 
 Two shining arrogant eyes had established dominance over his face and gave him the appearance of always leaning aggressively forward. Not even the effeminate swank of his riding clothes could hide the enormous power of that body—he seemed to fill those glistening boots until he strained the top lacing, and you could see a great pack of muscle shifting when his shoulder moved under his thin coat. It was a body capable of enormous leverage—a cruel body.
 
-### Final Observations
-
-This long-form text demonstrates how justified paragraphs appear on e-ink displays, how links are formatted with their grey backgrounds, and how various markdown elements render in a compact but readable layout optimized for minimal scrolling.
-
-The test includes:
-
-- ✓ Long paragraphs of prose
-- ✓ Multiple heading levels (H1, H2, H3)
-- ✓ Ordered and unordered lists
-- ✓ Nested lists
-- ✓ Blockquotes (single and multiple)
-- ✓ Emphasis and strong text
-- ✓ Horizontal rules
-- ✓ Inline code
-- ✓ Mixed content types
-
 ---
 
 *End of document*
