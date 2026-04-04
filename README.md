@@ -8,17 +8,17 @@ A minimalist Jekyll-based website optimized for e-ink devices with limited proce
 
 ---
 
-**📖 [Content Management Guide](CONTENT-GUIDE.md)** - Add content without Git or command line!  
-**🌐 [Edit on Prose.io](https://prose.io)** - Web-based editor (easiest method)
+**[Content Management Guide](CONTENT-GUIDE.md)** - Add content without Git or command line!  
+**[Edit on Prose.io](https://prose.io)** - Web-based editor (easiest method)
 
 ## Features
 
-- ✅ **Zero JavaScript** - Maximum compatibility with limited browsers
-- ✅ **Minimal CSS** - All critical styles inlined, <10KB per page
-- ✅ **Fast Loading** - Single HTTP request, instant rendering
-- ✅ **E-Ink Optimized** - High contrast, clean typography, simple layout
-- ✅ **Easy Content Management** - Write in Markdown, auto-generated navigation
-- ✅ **Mobile-Friendly** - Add content from any device via Git
+- **Zero JavaScript** - Maximum compatibility with limited browsers
+- **Minimal CSS** - All critical styles inlined, <10KB per page
+- **Fast Loading** - Single HTTP request, instant rendering
+- **E-Ink Optimized** - High contrast, clean typography, simple layout
+- **Easy Content Management** - Write in Markdown, auto-generated navigation
+- **Mobile-Friendly** - Add content from any device via Git
 
 ## Quick Start
 
@@ -58,11 +58,11 @@ A minimalist Jekyll-based website optimized for e-ink devices with limited proce
 jekyll serve --watch
 ```
 
-## ✨ Easy Content Management (No Technical Skills Required!)
+## Easy Content Management (No Technical Skills Required!)
 
 **Don't want to use Git or command line?** We've got you covered!
 
-### 🌐 Option 1: Prose.io (Recommended - Web-Based Editor)
+### Option 1: Prose.io (Recommended - Web-Based Editor)
 
 The **easiest way** to add content. Just open your browser:
 
@@ -72,24 +72,24 @@ The **easiest way** to add content. Just open your browser:
 4. **Create** or edit speeches with a simple web interface
 5. **Save** - your content goes live automatically!
 
-✅ Works like a blog editor  
-✅ No installation needed  
-✅ Works on any device with a browser  
-✅ Preview your changes before publishing
+Works like a blog editor  
+No installation needed  
+Works on any device with a browser  
+Preview your changes before publishing
 
-### 📝 Option 2: GitHub Web Interface
+### Option 2: GitHub Web Interface
 
 1. Go to your repository on GitHub and navigate to the `_posts` folder
 2. Click "Add file" → "Create new file"
 3. Write your content
 4. Click "Commit new file"
 
-### 📱 Option 3: Mobile Apps
+### Option 3: Mobile Apps
 
 - **iOS**: [Working Copy](https://workingcopyapp.com/) - Full Git client
 - **Android**: [MGit](https://play.google.com/store/apps/details?id=com.manichord.mgit) or [Markor](https://play.google.com/store/apps/details?id=net.gsantner.markor)
 
-### 📖 Full Guide for Non-Technical Users
+### Full Guide for Non-Technical Users
 
 **See**: [`CONTENT-GUIDE.md`](CONTENT-GUIDE.md) for detailed step-by-step instructions on all methods!
 
@@ -161,7 +161,7 @@ inkpage/
 
 ## Deployment Options
 
-### Option 1: Netlify (Recommended) ⭐
+### Option 1: Netlify (Recommended)
 
 **One-Click Deploy:**
 
@@ -188,12 +188,12 @@ inkpage/
 - Netlify automatically rebuilds and publishes in 1-2 minutes
 
 **Why Netlify?**
-- ✅ Automatic HTTPS
-- ✅ Instant cache invalidation
-- ✅ Free hosting
-- ✅ Global CDN
-- ✅ Easy custom domains
-- ✅ Deploy previews for pull requests
+- Automatic HTTPS
+- Instant cache invalidation
+- Free hosting
+- Global CDN
+- Easy custom domains
+- Deploy previews for pull requests
 
 ### Option 2: GitHub Pages
 
@@ -376,10 +376,10 @@ You are free to use, modify, and distribute this project. Attribution is appreci
 
 If you find this project useful, consider supporting its development:
 
-- ☕ **[Ko-fi](https://ko-fi.com/brennan)** - Buy me a coffee
-- 💖 **[GitHub Sponsors](https://github.com/sponsors/brennanbrown)** - Sponsor on GitHub
-- ⭐ **Star this repo** - Help others discover it
-- 🐛 **[Report Issues](https://github.com/brennanbrown/eink.site/issues)** - Help improve the project
+- **[Ko-fi](https://ko-fi.com/brennan)** - Buy me a coffee
+- **[GitHub Sponsors](https://github.com/sponsors/brennanbrown)** - Sponsor on GitHub
+- **Star this repo** - Help others discover it
+- **[Report Issues](https://github.com/brennanbrown/eink.site/issues)** - Help improve the project
 
 ### Get Help
 
@@ -402,4 +402,4 @@ Optimized for simplicity, performance, and compatibility.
 
 ---
 
-💙 Made with love for the e-ink community
+Made with love for the e-ink community
