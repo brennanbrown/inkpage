@@ -1,6 +1,8 @@
 ---
 layout: default
 title: All Posts
+nav: true
+nav_order: 2
 ---
 
 # All Posts
