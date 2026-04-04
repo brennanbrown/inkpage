@@ -367,7 +367,7 @@ When adding new features, maintain these principles:
 
 ## License
 
-- **Code**: MIT License - See [LICENSE](LICENSE) file for details
+- **Code**: AGPL 3.0 License - See [LICENSE](LICENSE) file for details
 - **Content**: All text content in `_posts/` is released into the Public Domain
 
 You are free to use, modify, and distribute this project. Attribution is appreciated but not required.

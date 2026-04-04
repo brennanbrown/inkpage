@@ -2,7 +2,7 @@
 
 This guide will help you configure your InkPage site after forking or deploying.
 
-## 🚀 Quick Setup (5 Minutes)
+## Quick Setup (5 Minutes)
 
 ### Step 1: Fork or Deploy
 
@@ -54,7 +54,7 @@ prose:
 
 ---
 
-## 🌐 Custom Domain Setup
+## Custom Domain Setup
 
 ### For Netlify (Recommended)
 
@@ -95,7 +95,7 @@ prose:
 
 ---
 
-## 🎨 Customization Options
+## Customization Options
 
 ### Change Site Title and Description
 
@@ -167,7 +167,7 @@ Add new categories by editing `speeches.md`:
 
 ---
 
-## 📝 Content Management
+## Content Management
 
 ### Delete Example Posts
 
@@ -211,7 +211,7 @@ Your content here...
 
 ---
 
-## 🔧 Advanced Configuration
+## Advanced Configuration
 
 ### Enable Comments (Optional)
 
@@ -239,7 +239,7 @@ For a static site, consider:
 
 ---
 
-## 🆘 Troubleshooting
+## Troubleshooting
 
 ### Site Not Building
 
@@ -280,18 +280,18 @@ bundle exec jekyll build
 
 ---
 
-## 📚 Next Steps
+## Next Steps
 
-1. ✅ Configure `_config.yml`
-2. ✅ Add custom domain (optional)
-3. ✅ Delete example posts
-4. ✅ Add your first post
-5. ✅ Customize footer
-6. ✅ Share your site!
+1. Configure `_config.yml`
+2. Add custom domain (optional)
+3. Delete example posts
+4. Add your first post
+5. Customize footer
+6. Share your site!
 
 ---
 
-## 🆘 Need Help?
+## Need Help?
 
 - **Documentation**: See [README.md](README.md)
 - **Content Guide**: See [CONTENT-GUIDE.md](CONTENT-GUIDE.md)
@@ -300,4 +300,4 @@ bundle exec jekyll build
 
 ---
 
-**Made your site awesome?** Consider giving the [original project](https://github.com/brennanbrown/inkpage) a ⭐ star on GitHub!
+**Made your site awesome?** Consider giving the [original project](https://github.com/brennanbrown/inkpage) a star on GitHub!

@@ -1,6 +1,6 @@
 # Quick Start Guide
 
-## ⚡ Easiest Method: Netlify + Prose.io (No Installation!)
+## Easiest Method: Netlify + Prose.io (No Installation!)
 
 **Don't want to install anything?** Deploy and edit entirely in your browser:
 
@@ -20,16 +20,16 @@
 4. **Navigate** to `_posts` folder
 5. **Click** "New File" and start writing!
 
-✅ No command line  
-✅ No installation  
-✅ Works on any device  
-✅ Free hosting
+No command line  
+No installation  
+Works on any device  
+Free hosting
 
 **[→ See full guide for non-technical users](CONTENT-GUIDE.md)**
 
 ---
 
-## 🚀 Developer Method: Local Setup in 3 Steps
+## Developer Method: Local Setup in 3 Steps
 
 ### 1. Install & Serve
 
@@ -70,7 +70,7 @@ The site automatically rebuilds when you save. Just refresh your browser!
 
 ---
 
-## 📱 Adding Content from Mobile
+## Adding Content from Mobile
 
 ### Using Git on Mobile
 
@@ -92,19 +92,19 @@ git push
 
 ---
 
-## 🎯 File Naming Convention
+## File Naming Convention
 
 Always use this format: `YYYY-MM-DD-title-with-dashes.md`
 
 **Examples:**
-- ✅ `2025-09-30-quarterly-review.md`
-- ✅ `2025-12-25-holiday-message.md`
-- ❌ `my-speech.md` (missing date)
-- ❌ `2025-9-5-speech.md` (use 09 and 05)
+- `2025-09-30-quarterly-review.md`
+- `2025-12-25-holiday-message.md`
+- `my-speech.md` (missing date)
+- `2025-9-5-speech.md` (use 09 and 05)
 
 ---
 
-## 📂 Categories
+## Categories
 
 Choose one for each post:
 
@@ -114,7 +114,7 @@ Choose one for each post:
 
 ---
 
-## 🔧 Common Commands
+## Common Commands
 
 ```bash
 # Serve locally
@@ -135,7 +135,7 @@ du -sh _site
 
 ---
 
-## 📊 Performance Targets
+## Performance Targets
 
 Your pages should stay under these limits:
 
@@ -151,7 +151,7 @@ find _site -name "*.html" -exec wc -c {} \;
 
 ---
 
-## 🎨 Styling Tips
+## Styling Tips
 
 Keep it minimal for e-ink compatibility:
 
@@ -165,7 +165,7 @@ Keep it minimal for e-ink compatibility:
 
 ---
 
-## 🚨 Troubleshooting
+## Troubleshooting
 
 ### Posts not showing up?
 - Check filename format: `YYYY-MM-DD-title.md`
@@ -185,7 +185,7 @@ bundle exec jekyll build --trace
 
 ---
 
-## 📚 Learn More
+## Learn More
 
 - **Full Documentation**: See `README.md`
 - **Technical Specs**: See `docs/spec-sheet.md`
@@ -193,7 +193,7 @@ bundle exec jekyll build --trace
 
 ---
 
-## ✅ Checklist for New Posts
+## Checklist for New Posts
 
 - [ ] File named correctly: `YYYY-MM-DD-title.md`
 - [ ] Front matter includes: layout, title, date, category
@@ -201,4 +201,4 @@ bundle exec jekyll build --trace
 - [ ] No images or external links
 - [ ] Tested on actual e-ink device (if available)
 
-Happy writing! 📝
+Happy writing!

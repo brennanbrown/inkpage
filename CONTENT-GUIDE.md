@@ -4,7 +4,7 @@ This guide shows you how to add and edit speeches on your e-ink reader website *
 
 ---
 
-## 🌐 Method 1: Prose.io (Recommended - Easiest!)
+## Method 1: Prose.io (Recommended - Easiest!)
 
 **Prose.io** is a simple web editor that connects to your GitHub repository. It's like using a blog editor, but your content goes directly to your website.
 
@@ -48,14 +48,14 @@ This guide shows you how to add and edit speeches on your e-ink reader website *
 
 ### Prose.io Tips
 
-- ✅ Use the **formatting toolbar** for headers, lists, and links
-- ✅ **Preview** your changes with the eye icon
-- ✅ **Auto-save** works if you enable it in settings
-- ✅ Works on **mobile browsers** too!
+- Use the **formatting toolbar** for headers, lists, and links
+- **Preview** your changes with the eye icon
+- **Auto-save** works if you enable it in settings
+- Works on **mobile browsers** too!
 
 ---
 
-## 📝 Method 2: GitHub Web Interface (No Extra Tools)
+## Method 2: GitHub Web Interface (No Extra Tools)
 
 GitHub has a built-in editor that works great for simple edits.
 
@@ -101,7 +101,7 @@ Your speech content goes here...
 
 ---
 
-## 📱 Method 3: Mobile Apps
+## Method 3: Mobile Apps
 
 ### iOS - Working Copy (Best for iPhone/iPad)
 
@@ -133,7 +133,7 @@ Your speech content goes here...
 
 ---
 
-## ✍️ Method 4: Any Text Editor + Git Desktop
+## Method 4: Any Text Editor + Git Desktop
 
 If you prefer writing on your computer without using the command line:
 
@@ -158,7 +158,7 @@ If you prefer writing on your computer without using the command line:
 
 ---
 
-## 📋 Speech Template
+## Speech Template
 
 Copy this template whenever you create a new speech:
 
@@ -202,16 +202,16 @@ Your closing thoughts...
 
 ---
 
-## 📅 File Naming Rules
+## File Naming Rules
 
 **ALWAYS** use this format: `YYYY-MM-DD-title-with-dashes.md`
 
-✅ **Good Examples**:
+**Good Examples**:
 - `2025-09-30-quarterly-business-review.md`
 - `2025-12-25-holiday-message-to-team.md`
 - `2025-01-01-new-years-resolutions.md`
 
-❌ **Bad Examples**:
+**Bad Examples**:
 - `my-speech.md` ← Missing date
 - `2025-9-5-speech.md` ← Use 09 and 05 (two digits)
 - `2025-09-30 my speech.md` ← No spaces allowed
@@ -219,7 +219,7 @@ Your closing thoughts...
 
 ---
 
-## 🎨 Formatting Tips
+## Formatting Tips
 
 ### Headers
 ```markdown
@@ -258,7 +258,7 @@ Your closing thoughts...
 
 ---
 
-## ⚡ Quick Reference
+## Quick Reference
 
 | Task | Easiest Method |
 |------|----------------|
@@ -269,26 +269,26 @@ Your closing thoughts...
 
 ---
 
-## 🆘 Troubleshooting
+## Troubleshooting
 
 ### My speech isn't showing up
 
 **Check**:
-- ✅ File is in `_posts/` folder
-- ✅ Filename starts with date: `YYYY-MM-DD-`
-- ✅ Front matter is correctly formatted (no typos)
-- ✅ Date is not in the future
-- ✅ Changes were committed AND pushed
+- File is in `_posts/` folder
+- Filename starts with date: `YYYY-MM-DD-`
+- Front matter is correctly formatted (no typos)
+- Date is not in the future
+- Changes were committed AND pushed
 
 **Wait**: GitHub Pages can take 1-2 minutes to rebuild
 
 ### I see an error after committing
 
 **Common causes**:
-- ❌ Missing dashes `---` around front matter
-- ❌ Quotes not closed properly
-- ❌ Invalid date format
-- ❌ Missing required fields (title, date, layout)
+- Missing dashes `---` around front matter
+- Quotes not closed properly
+- Invalid date format
+- Missing required fields (title, date, layout)
 
 **Fix**: Edit the file and correct the errors
 
@@ -302,7 +302,7 @@ Or use Prose.io to delete files directly.
 
 ---
 
-## 🎯 Best Practices
+## Best Practices
 
 1. **Write offline first** - Draft in any editor, then copy to website
 2. **Use descriptive filenames** - `2025-09-30-q3-financial-review.md` not `speech.md`
@@ -313,19 +313,19 @@ Or use Prose.io to delete files directly.
 
 ---
 
-## 🚀 Ready to Start?
+## Ready to Start?
 
 **Option A - Easiest**:  
-👉 **[Open Prose.io now](https://prose.io)**
+**[Open Prose.io now](https://prose.io)**
 
 **Option B - Simple**:  
-👉 **Go to your GitHub repository and navigate to `_posts` folder**
+**Go to your GitHub repository and navigate to `_posts` folder**
 
 **Option C - Mobile**:  
-👉 **Download Working Copy (iOS) or MGit (Android)**
+**Download Working Copy (iOS) or MGit (Android)**
 
 ---
 
 **Questions?** Open an issue on your GitHub repository or check the [original project](https://github.com/brennanbrown/inkpage)
 
-Happy writing! ✨
+Happy writing!
