@@ -1,0 +1,2 @@
+{% assign nav_pages = site.pages | where: "nav", true | sort: "nav_order" %}
+{% for nav_page in nav_pages %}<a href="{{ nav_page.url }}">{{ nav_page.title }}</a>{% unless forloop.last %} | {% endunless %}{% endfor %}
