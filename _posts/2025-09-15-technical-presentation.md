@@ -1,5 +1,5 @@
 ---
-layout: default
+layout: post
 title: "Static Site Architecture for E-Ink Devices"
 date: 2025-09-15
 category: technical

@@ -1,5 +1,5 @@
 ---
-layout: default
+layout: post
 title: "Q3 Quarterly Business Review"
 date: 2025-09-20
 category: business

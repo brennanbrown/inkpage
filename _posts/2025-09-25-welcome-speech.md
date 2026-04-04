@@ -1,5 +1,5 @@
 ---
-layout: default
+layout: post
 title: "Welcome to the E-Ink Reader"
 date: 2025-09-25
 category: personal

@@ -1,5 +1,5 @@
 ---
-layout: default
+layout: post
 title: "Markdown Formatting Test"
 date: 2025-09-10
 category: technical
