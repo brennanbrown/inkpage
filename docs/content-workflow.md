@@ -10,12 +10,12 @@ This document shows all the different ways you can add content to your e-ink rea
 └─────────────────────────────────────────────────────────────┘
 
 ┌──────────────────┐  ┌──────────────────┐  ┌──────────────────┐
-│   🌐 Prose.io    │  │  💻 GitHub Web   │  │  📱 Mobile Apps  │
+│    Prose.io      │  │    GitHub Web    │  │   Mobile Apps    │
 │                  │  │                  │  │                  │
-│  ✅ Easiest      │  │  ✅ Simple       │  │  ✅ On-the-go    │
-│  ✅ Web-based    │  │  ✅ Built-in     │  │  ✅ Offline      │
-│  ✅ Preview      │  │  ⚠️  Basic UI    │  │  ⚠️  App needed  │
-│  ✅ Metadata UI  │  │  ⚠️  No preview  │  │  ⚠️  Git knowledge│
+│  - Easiest       │  │  - Simple        │  │  - On-the-go     │
+│  - Web-based     │  │  - Built-in      │  │  - Offline       │
+│  - Preview       │  │  - Basic UI      │  │  - App needed    │
+│  - Metadata UI   │  │  - No preview    │  │  - Git knowledge │
 └──────────────────┘  └──────────────────┘  └──────────────────┘
         ↓                     ↓                      ↓
         └─────────────────────┴──────────────────────┘
